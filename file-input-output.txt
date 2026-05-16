@@ -1,0 +1,5 @@
+File Input/Output (I/O) in Python is how your program interacts with files on your computer.
+
+Input (Reading): Bringing data from a file into your Python code.
+
+Output (Writing): Saving data from your Python code into a file.
